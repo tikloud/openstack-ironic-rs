@@ -8,5 +8,6 @@
   "sha256": "b18b65f55c774b1d9cd1836346a33cb00a0adf959fdbc2e560a24fb09416f416",
   "spec_version": "1.115",
   "title": "OpenStack Baremetal API",
-  "openstack_release": "2026.2"
+  "openstack_release": "2026.2",
+  "openstack_service_version": "39.1.0"
 }
